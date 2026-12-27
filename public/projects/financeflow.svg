@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#12304a"/></linearGradient>
+    <linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#34d399" stop-opacity=".45"/><stop offset="1" stop-color="#34d399" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="1200" height="600" fill="url(#bg)"/>
+  <g stroke="#fff" stroke-opacity=".08" stroke-width="2"><path d="M150 180H1050M150 280H1050M150 380H1050M150 480H1050"/></g>
+  <g fill="#60a5fa" fill-opacity=".35"><rect x="190" y="400" width="60" height="80" rx="8"/><rect x="340" y="360" width="60" height="120" rx="8"/><rect x="490" y="385" width="60" height="95" rx="8"/><rect x="640" y="320" width="60" height="160" rx="8"/><rect x="790" y="290" width="60" height="190" rx="8"/><rect x="940" y="230" width="60" height="250" rx="8"/></g>
+  <path d="M220 350L370 300L520 325L670 240L820 210L970 140V480H220Z" fill="url(#area)"/>
+  <path d="M220 350L370 300L520 325L670 240L820 210L970 140" fill="none" stroke="#34d399" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="970" cy="140" r="16" fill="#34d399"/>
+</svg>

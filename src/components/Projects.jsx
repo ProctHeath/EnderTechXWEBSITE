@@ -34,6 +34,10 @@ export default function Projects() {
       <div className="container fade-in" ref={ref}>
         <h2 className="section-title">Mes Projets</h2>
         <p className="section-subtitle">Découvrez quelques-uns de mes travaux récents.</p>
+        <div className="projects-note">
+          <h3><i className="fa-solid fa-wand-magic-sparkles" /> {config.projectsNote.title}</h3>
+          <p>{config.projectsNote.text}</p>
+        </div>
         <div className="projects-grid">
           {config.projects.map((p, i) => (
             <div key={i} className="project-card card" onClick={() => setSelected(i)}>
@@ -51,12 +55,15 @@ export default function Projects() {
                     <span key={j} className="tag">{t}</span>
                   ))}
                 </div>
-                <div className="project-links">
-                  <a href={p.youtube} className="btn-primary btn-sm">YouTube</a>
-                  <a href={p.github} className="btn-outline btn-sm">
-                    <i className="fa-brands fa-github" /> Code
-                  </a>
-                </div>
+                {p.links.length > 0 && (
+                  <div className="project-links" onClick={e => e.stopPropagation()}>
+                    {p.links.map(l => (
+                      <a key={l.url} href={l.url} target="_blank" rel="noreferrer" className={`${l.primary ? 'btn-primary' : 'btn-outline'} btn-sm`}>
+                        {l.icon && <i className={l.icon} />} {l.label}
+                      </a>
+                    ))}
+                  </div>
+                )}
               </div>
             </div>
           ))}
