@@ -3,13 +3,13 @@ const config = {
   tagline: 'The Future of Web Coding',
   description: "Création d'applications web, mobiles et IoT avec les technologies modernes.",
   heroSubtitle: 'Fullstack & Mobile Developer',
-  heroCommand: 'git clone https://github.com/EnderTechX/portfolio.git',
+  heroCommand: 'git clone https://github.com/TechXCorp/EnderTechXWEBSITE.git',
   email: 'contact@techxcorp.dev',
   location: 'France',
   resumeUrl: '#',
 
   social: {
-    github: 'https://github.com/ProctHeath',
+    github: 'https://github.com/TechXCorp',
     linkedin: 'https://www.linkedin.com/in/sa%C3%AFd-dilmi-aribi-9a7a663b6',
     twitter: 'https://twitter.com/EnderTechX',
   },
@@ -72,8 +72,8 @@ const config = {
       tags: ['SwiftUI', 'Flutter', 'Open Food Facts'],
       image: '/projects/fitplan.jpg',
       links: [
-        { label: 'iPhone', url: 'https://github.com/ProctHeath/fitplan-studio-ios', icon: 'fa-brands fa-apple' },
-        { label: 'Android', url: 'https://github.com/ProctHeath/fitplan-studio-android', icon: 'fa-brands fa-android' },
+        { label: 'iPhone', url: 'https://github.com/TechXCorp/fitplan-studio-ios', icon: 'fa-brands fa-apple' },
+        { label: 'Android', url: 'https://github.com/TechXCorp/fitplan-studio-android', icon: 'fa-brands fa-android' },
       ],
     },
     {
@@ -90,7 +90,7 @@ const config = {
       image: '/projects/anis.jpg',
       links: [
         { label: 'Voir le site', url: 'https://les-chroniques-danis.techxcorp.dev/', primary: true },
-        { label: 'Code', url: 'https://github.com/ProctHeath/les-chroniques-danis', icon: 'fa-brands fa-github' },
+        { label: 'Code', url: 'https://github.com/TechXCorp/les-chroniques-danis', icon: 'fa-brands fa-github' },
       ],
     },
     {
@@ -100,7 +100,7 @@ const config = {
       image: '/projects/pyragon.jpg',
       links: [
         { label: 'Voir le site', url: 'https://artist.techxcorp.dev/', primary: true },
-        { label: 'Code', url: 'https://github.com/ProctHeath/PYRAGON_Website', icon: 'fa-brands fa-github' },
+        { label: 'Code', url: 'https://github.com/TechXCorp/PYRAGON_Website', icon: 'fa-brands fa-github' },
       ],
     },
   ],

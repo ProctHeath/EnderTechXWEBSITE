@@ -62,6 +62,7 @@
   font-size: 0.9rem;
   line-height: 1.6;
   color: var(--text);
+  overflow-wrap: anywhere;
 }
 .prompt {
   color: #22c55e;
